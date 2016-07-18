@@ -48,3 +48,7 @@ Dump extra information about the held item, useful for the vanilla MineTweaker c
 `/blockstats [range]`
 
 Dump block statistics around player in a certain range to the logs folder. The format is a `;` separated csv file.
+
+`/loadorder`
+
+Dump mod load order to chat and the logs folder. The format of the file in the logs folder is a `;` separated csv file and contains extra information (eg dependencies). `[v0.2]`
